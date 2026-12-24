@@ -20,5 +20,16 @@ int main () {
     cout << "Difference = " << (x-y) << endl;
     cout << "Product = " << (x*y) << endl;
     cout << "Division = " << (x/y) << endl;
+
+    // conditional statements
+    int n;
+    cout << "Enter a number" << endl;
+    cin >> n;
+    if (n>=0) {
+        cout << "The number is positive" << endl;
+    } else {
+        cout << "The number is negative" << endl;
+    }
+    
     return 0;
 }
